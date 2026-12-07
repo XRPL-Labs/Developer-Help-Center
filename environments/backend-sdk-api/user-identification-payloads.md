@@ -21,7 +21,10 @@ A sign `SignIn` sign request can be as simple as this:
 }
 ```
 
-All Xumm payload options are valid for a `SignIn` transaction.
+All Xumm payload options are valid for a `SignIn` transaction, with two exceptions:
+
+* `options.multisign`: not possible. A `SignIn` identifies one account and is signed by that account alone. A `SignIn` payload with `options.multisign` set is rejected when you create it (HTTP 400, error code `625`).
+* `options.submit`: ignored. A `SignIn` is never submitted.
 
 \
 After the user signs your SignIn request, the server to server call (to your configured Webhook location) will receive the signed transaction containing the signed transaction HEX blob.

@@ -31,12 +31,33 @@ xApps are web apps, embedded in Xaman. They add value for users, using sign requ
 
 These are the requirements developers most often miss. The full list is in the [xApp publishing and review](xapp-publishing-and-review.md) article.
 
-* You've completed KYC, and you're not anonymous.
-* The source code of your xApp, and of its backend if it has one, is public on GitHub.
+##### Identity
+
+* You have completed KYC, and you are not anonymous.
+
+##### Protecting users
+
 * Your xApp never asks for an account secret or private keys, in any form.
-* Your xApp never asks users to sign SetRegularKey or SignerListSet transactions. There are no exceptions.
-* Use the user and account details from the xApp OTT. Do not build "Login with Xaman", "Connect Xaman", or "Disconnect Xaman" flows. See [Authorization & Credentials](https://docs.xaman.dev/concepts/authorization.md).
+* Your xApp never asks users to sign `SetRegularKey` or `SignerListSet` transactions. There are no exceptions.
+
+##### Signing in
+
+* Use the user and account details from the xApp OTT. Do not build "Login with Xaman", "Connect Xaman", or "Disconnect Xaman" flows. See Authorization & Credentials.
+
+##### Source code and backend
+
+* Open source is not required. Your xApp and its backend can stay in private repositories.
+* Your xApp can use your existing APIs, such as NFT indexing, market data, and P2P services. You do not need to publish the source code of those services.
+
+##### Fees
+
+* You can set your own platform fee model, including fee exemptions for NFT holders, as long as your xApp meets our standards and does not negatively affect users.
+* Xaman's own fee model still applies, independently of yours.
+
+##### Reviews and updates
+
 * Every change to your xApp, however small, needs a new review before it goes live.
+* Updates to your backend alone do not need a new review, provided they do not change how your xApp functions or behaves.
 
 ### Technical
 

@@ -8,6 +8,10 @@ description: Returns information about the signed in user (in case of xApp or We
 This method only applies to the xApp & Web3 (browser) flow. Backend flows (using API Key & API Secret) have no user context.
 {% endhint %}
 
+{% hint style="warning" %}
+**xApp flow: `account` is the account that was selected in Xumm when the xApp was opened. It is not a proven login on its own.** Before your backend uses it as a login, check the claim `accountaccess` of the xApp JWT: only `FULL` means that the user owns the account. See [Your own backend (Auth)](../../environments/xapps-dapps/your-own-backend-auth.md).
+{% endhint %}
+
 The following properties are part of the `user` object. Every property is a `Promise` that is resolved when the user is signed in.
 
 * `account` - r-address
